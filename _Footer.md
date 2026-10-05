@@ -1,0 +1,1 @@
+Copyright (c) 2026 Albert Müller and individual contributors
